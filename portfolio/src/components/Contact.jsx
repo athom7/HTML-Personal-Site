@@ -38,6 +38,12 @@ const Contact = () => {
       name: 'LinkedIn',
       url: 'https://linkedin.com/in/andreasthomsen7',
       color: 'hover:text-blue-500'
+    },
+    {
+      icon: FaGithub,
+      name: 'GitHub',
+      url: 'https://github.com/athom7',
+      color: 'hover:text-slate-400'
     }
   ]
 
