@@ -23,4 +23,20 @@
   .glow {
     text-shadow: 0 0 20px rgba(96, 165, 250, 0.5);
   }
+
+  .headshot-container {
+    @apply transition-transform duration-500 ease-out;
+  }
+
+  .headshot-container:hover {
+    @apply scale-105;
+  }
+
+  .headshot-container img {
+    @apply transition-all duration-500;
+  }
+
+  .headshot-container:hover img {
+    @apply brightness-110;
+  }
 }
